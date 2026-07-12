@@ -75,7 +75,6 @@ edges out the rest.
 GCN 0.99902, GNN 0.99905.)*
 
 ![Electron nominal-model resolution](assets/g3_resolution_r2.png)
-![Electron resolution incl. Transformer](assets/v2_e_resolution.png)
 
 ### Pions (hadronic showers)
 
