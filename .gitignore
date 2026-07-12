@@ -1,0 +1,7 @@
+*.h5
+*.h5.gz
+*.gz
+*.csv
+*.pth
+.ipynb_checkpoints/
+.claude-backups/
